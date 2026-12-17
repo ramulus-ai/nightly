@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 801,
+  "sequence": 901,
   "history": [],
   "pending": [
     {
@@ -15,6 +15,13 @@
       "sha": "f1f312e7c6062428168a67a8bd3cc106668e13a6",
       "at": "2026-12-17T19:40:04.831Z",
       "packagingRunId": 50137387272,
+      "packagingAttempt": 1
+    },
+    {
+      "version": "0.1.2-nightly.901",
+      "sha": "f1f312e7c6062428168a67a8bd3cc106668e13a6",
+      "at": "2026-12-17T20:04:58.501Z",
+      "packagingRunId": 50144494952,
       "packagingAttempt": 1
     }
   ],
