@@ -3,6 +3,12 @@
   "sequence": 2501,
   "history": [
     {
+      "version": "0.1.2-nightly.2301",
+      "sha": "53781e57aa034cd7e2f1eade0cf6ed394e4a2dd7",
+      "digest": "2c83715d221d05fca22fe5a7d4b0642410250d6323ce684ee73cfd9404747e7a",
+      "at": "2026-12-19T10:04:44.184Z"
+    },
+    {
       "version": "0.1.2-nightly.2101",
       "sha": "b118aa630c43e78b5cb0b238ccaf95f52392f6d7",
       "digest": "098518e058df89eb972742f9be43e1f1211969b1c62fbf8f6a821f4c9606d392",
@@ -44,13 +50,6 @@
       "packagingAttempt": 1
     },
     {
-      "version": "0.1.2-nightly.2301",
-      "sha": "53781e57aa034cd7e2f1eade0cf6ed394e4a2dd7",
-      "at": "2026-12-19T09:33:03.348Z",
-      "packagingRunId": 50471186409,
-      "packagingAttempt": 1
-    },
-    {
       "version": "0.1.2-nightly.2501",
       "sha": "dd8d2917173569e18533d84ba339d8611c16e322",
       "at": "2026-12-19T09:50:41.598Z",
@@ -60,7 +59,7 @@
   ],
   "garbage": [],
   "highWater": {
-    "version": "0.1.2-nightly.2101",
-    "sha": "b118aa630c43e78b5cb0b238ccaf95f52392f6d7"
+    "version": "0.1.2-nightly.2301",
+    "sha": "53781e57aa034cd7e2f1eade0cf6ed394e4a2dd7"
   }
 }
