@@ -3,6 +3,12 @@
   "sequence": 7201,
   "history": [
     {
+      "version": "0.1.7-nightly.7201",
+      "sha": "e6a54f54c1916e0bad0be70ab727dfda282f40ee",
+      "digest": "c3b32eac2fa39253a3e881ac9f48d32f127fcd098d924c50e6a28fd8cfa137b2",
+      "at": "2026-12-25T11:41:12.744Z"
+    },
+    {
       "version": "0.1.6-nightly.7001",
       "sha": "7a7139f8ee2ba32be71ea0a33a691889b95d40da",
       "digest": "8bacb485c7380779b490b119827078c354bb21b32c256457271627300b2bacdf",
@@ -134,18 +140,11 @@
       "at": "2026-12-24T10:56:36.462Z",
       "packagingRunId": 51570113079,
       "packagingAttempt": 1
-    },
-    {
-      "version": "0.1.7-nightly.7201",
-      "sha": "e6a54f54c1916e0bad0be70ab727dfda282f40ee",
-      "at": "2026-12-25T11:10:41.840Z",
-      "packagingRunId": 51775586965,
-      "packagingAttempt": 1
     }
   ],
   "garbage": [],
   "highWater": {
-    "version": "0.1.6-nightly.7001",
-    "sha": "7a7139f8ee2ba32be71ea0a33a691889b95d40da"
+    "version": "0.1.7-nightly.7201",
+    "sha": "e6a54f54c1916e0bad0be70ab727dfda282f40ee"
   }
 }
