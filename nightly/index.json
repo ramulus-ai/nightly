@@ -91,12 +91,6 @@
       "sha": "2fab6ff0799589585f86efb37d07277aa8b68bf7",
       "digest": "648279f27751de7cc9b461d64f0954ee12516cb6f71d8d047852ae723a7bdc15",
       "at": "2026-12-18T04:12:58.673Z"
-    },
-    {
-      "version": "0.1.2-nightly.901",
-      "sha": "f1f312e7c6062428168a67a8bd3cc106668e13a6",
-      "digest": "caa3db2448eec1e011d5bbc58907e64975e9501a0a4d8cc1ee1a9f7b394fe9f6",
-      "at": "2026-12-17T20:48:33.892Z"
     }
   ],
   "pending": [
@@ -136,7 +130,14 @@
       "packagingAttempt": 1
     }
   ],
-  "garbage": [],
+  "garbage": [
+    {
+      "version": "0.1.2-nightly.901",
+      "sha": "f1f312e7c6062428168a67a8bd3cc106668e13a6",
+      "digest": "caa3db2448eec1e011d5bbc58907e64975e9501a0a4d8cc1ee1a9f7b394fe9f6",
+      "at": "2026-12-17T20:48:33.892Z"
+    }
+  ],
   "highWater": {
     "version": "0.1.6-nightly.6501",
     "sha": "0bc3bb73c8c4a2ee4c9f16549564ef4c6ab26fb0"
