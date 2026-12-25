@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 7201,
+  "sequence": 7301,
   "history": [
     {
       "version": "0.1.7-nightly.7201",
@@ -133,6 +133,13 @@
       "sha": "cf48992667524b294076f56f4fbd4bac022e8f84",
       "at": "2026-12-24T10:56:36.462Z",
       "packagingRunId": 51570113079,
+      "packagingAttempt": 1
+    },
+    {
+      "version": "0.1.7-nightly.7301",
+      "sha": "49d7a945c52c66c76ee5a0bd2abccaa748d56a21",
+      "at": "2026-12-25T18:03:54.943Z",
+      "packagingRunId": 51826140981,
       "packagingAttempt": 1
     }
   ],
