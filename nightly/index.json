@@ -136,14 +136,7 @@
       "packagingAttempt": 1
     }
   ],
-  "garbage": [
-    {
-      "version": "0.1.2-nightly.1301",
-      "sha": "2fab6ff0799589585f86efb37d07277aa8b68bf7",
-      "digest": "648279f27751de7cc9b461d64f0954ee12516cb6f71d8d047852ae723a7bdc15",
-      "at": "2026-12-18T04:12:58.673Z"
-    }
-  ],
+  "garbage": [],
   "highWater": {
     "version": "0.1.7-nightly.7201",
     "sha": "e6a54f54c1916e0bad0be70ab727dfda282f40ee"
