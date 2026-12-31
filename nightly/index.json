@@ -135,56 +135,7 @@
       "packagingAttempt": 1
     }
   ],
-  "garbage": [
-    {
-      "version": "0.1.5-nightly.5401",
-      "sha": "875076174213c61de82efa5bed1716c82951c4a9",
-      "digest": "b3a95f0a8c6d1589ba18152271765102ee358ebc5eaace66fb755e9e3af5f0b1",
-      "at": "2026-12-24T00:37:31.581Z"
-    },
-    {
-      "version": "0.1.4-nightly.4801",
-      "sha": "7654ca539235f3e75b7f3722a3cfe9987f1e1be3",
-      "digest": "e3694503ea56369a32ce08fe2887b35088d702eb6e4724b53d313b2b755e19ec",
-      "at": "2026-12-22T22:48:40.540Z"
-    },
-    {
-      "version": "0.1.3-nightly.3901",
-      "sha": "841c4c95d4ad69d5d706e042862f57ca90122d58",
-      "digest": "29df15c62cccd643c001641493a0ac715b4e17ff1f2485ffb22e6dfcbbec2d3b",
-      "at": "2026-12-21T20:32:27.521Z"
-    },
-    {
-      "version": "0.1.2-nightly.3501",
-      "sha": "bdc85ac074fd7ea273a4b9fcef853405f624136f",
-      "digest": "eb731619fdcb944f075f4895cf2847941ad277e9897ee271a11f3da6cf7bb294",
-      "at": "2026-12-20T23:49:49.311Z"
-    },
-    {
-      "version": "0.1.2-nightly.3001",
-      "sha": "53a03edc486267b817879b0cbb1116b27023d586",
-      "digest": "f85a34af4d929af08c2275cfd6e681535951f6fbc0a9dd1604b3031a89ec1134",
-      "at": "2026-12-20T23:02:13.267Z"
-    },
-    {
-      "version": "0.1.2-nightly.2901",
-      "sha": "c1c06c4027fbcd7f427c5a46a5b3e2daf6f1190d",
-      "digest": "d514faf13f1733048fb4d71d119dd2ba521f1bb04b22e0f55437ca4d4d797524",
-      "at": "2026-12-20T16:48:31.795Z"
-    },
-    {
-      "version": "0.1.2-nightly.2801",
-      "sha": "e08cafc39e0cce78b7834b4c0265a767cbf8ed84",
-      "digest": "468c6af7669417ed172ee2f516400083e9f1a44944be7f8c0aaea2515d46925e",
-      "at": "2026-12-20T10:09:08.208Z"
-    },
-    {
-      "version": "0.1.2-nightly.2701",
-      "sha": "6354fca4dca3a6c8724b39607278bc6c45518f1a",
-      "digest": "70888c9b884ea047b0cfa50b7cd1a06fffdc87e307c1c39e5ce905e26920d744",
-      "at": "2026-12-19T22:47:25.217Z"
-    }
-  ],
+  "garbage": [],
   "highWater": {
     "version": "0.1.7-nightly.12801",
     "sha": "e8be723cced165a4defa19c7ebd5980aa8bf9697"
